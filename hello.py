@@ -1,3 +1,5 @@
+"""Smoke test: confirm the API key works and inspect a basic response."""
+
 import anthropic
 from dotenv import load_dotenv
 
