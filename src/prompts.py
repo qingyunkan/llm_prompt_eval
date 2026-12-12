@@ -9,8 +9,8 @@ SYSTEM = "You are a news topic classifier."
 INSTRUCTION = f"Classify the news article into exactly one category: {', '.join(LABELS)}."
 DIRECT_FORMAT = "Answer with the category name only."
 REASONING_FORMAT = (
-    "First give a one-sentence reason."
-    "Then, on a new line, write 'Label: 'folowed by the category name."
+    "First give a one-sentence reason. "
+    "Then, on a new line, write 'Label: 'followed by the category name."
 )
 
 def user_message(text: str, answer_format: str) -> dict:
