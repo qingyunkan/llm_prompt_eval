@@ -1,0 +1,994 @@
+id,strategy,true_label,predicted,reply,stop_reason,input_tokens,output_tokens
+0,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,161,9
+1,direct,Business,Business,Business,end_turn,137,4
+2,direct,Business,Business,Business,end_turn,161,4
+3,direct,World,World,World,end_turn,176,3
+4,direct,Sports,Sports,Sports,end_turn,184,5
+5,direct,Sports,Sports,Sports,end_turn,151,5
+6,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,140,9
+7,direct,World,World,World,end_turn,132,3
+8,direct,World,World,World,end_turn,126,3
+9,direct,Business,Business,Business,end_turn,165,4
+10,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,134,9
+11,direct,World,World,World,end_turn,194,3
+12,direct,World,World,World,end_turn,124,3
+13,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,148,9
+14,direct,World,World,World,end_turn,132,3
+15,direct,World,Business,Business,end_turn,117,4
+16,direct,Sci/Tech,World,World,end_turn,138,3
+17,direct,World,World,World,end_turn,167,3
+18,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,102,9
+19,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,184,9
+20,direct,Sports,Sports,Sports,end_turn,167,5
+21,direct,Business,Business,Business,end_turn,170,4
+22,direct,Sports,Sports,Sports,end_turn,158,5
+23,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,165,9
+24,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,167,9
+25,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,129,9
+26,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,135,9
+27,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,139,9
+28,direct,Sports,Sports,Sports,end_turn,146,5
+29,direct,Sports,Sports,Sports,end_turn,132,5
+30,direct,Business,Business,Business,end_turn,139,4
+31,direct,Business,Business,Business,end_turn,339,4
+32,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,145,9
+33,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,118,9
+34,direct,World,World,World,end_turn,163,3
+35,direct,Sports,Sports,Sports,end_turn,154,5
+36,direct,Sports,Sports,Sports,end_turn,159,5
+37,direct,Sports,Sports,Sports,end_turn,157,5
+38,direct,World,World,World,end_turn,159,3
+39,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,143,9
+40,direct,Sci/Tech,Business,Business,end_turn,149,4
+41,direct,World,World,World,end_turn,171,3
+42,direct,Business,Business,Business,end_turn,224,4
+43,direct,Business,Business,Business,end_turn,131,4
+44,direct,Sports,Sports,Sports,end_turn,196,5
+45,direct,World,World,World,end_turn,146,3
+46,direct,Business,Business,Business,end_turn,129,4
+47,direct,Business,Business,Business,end_turn,147,4
+48,direct,Sports,Sports,Sports,end_turn,190,5
+49,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,108,9
+50,direct,Sports,Sports,Sports,end_turn,166,5
+51,direct,World,World,World,end_turn,153,3
+52,direct,Business,Business,Business,end_turn,145,4
+53,direct,Sports,Sports,Sports,end_turn,136,5
+54,direct,Sports,Sports,Sports,end_turn,177,5
+55,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,134,9
+56,direct,Sports,Sports,Sports,end_turn,128,5
+57,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,144,9
+58,direct,World,World,World,end_turn,113,3
+59,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,155,9
+60,direct,World,World,World,end_turn,158,3
+61,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,133,9
+62,direct,Business,Business,Business,end_turn,131,4
+63,direct,Business,Business,Business,end_turn,240,4
+64,direct,Business,Business,Business,end_turn,143,4
+65,direct,Sports,Sports,Sports,end_turn,150,5
+66,direct,Business,Business,Business,end_turn,131,4
+67,direct,World,World,World,end_turn,138,3
+68,direct,Sci/Tech,World,World,end_turn,155,3
+69,direct,Sports,Sports,Sports,end_turn,158,5
+70,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,165,9
+71,direct,Sports,Sports,Sports,end_turn,127,5
+72,direct,World,World,World,end_turn,162,3
+73,direct,Business,Business,Business,end_turn,131,4
+74,direct,Sports,Business,Business,end_turn,145,4
+75,direct,Sports,Sports,Sports,end_turn,152,5
+76,direct,Business,World,World,end_turn,131,3
+77,direct,Sports,Sports,Sports,end_turn,153,5
+78,direct,Sports,Sports,Sports,end_turn,127,5
+79,direct,Sports,Sports,Sports,end_turn,220,5
+80,direct,Business,Business,Business,end_turn,137,4
+81,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,146,9
+82,direct,Business,Business,Business,end_turn,133,4
+83,direct,World,World,World,end_turn,156,3
+84,direct,World,Sci/Tech,Sci/Tech,end_turn,190,9
+85,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,129,9
+86,direct,World,Sci/Tech,Sci/Tech,end_turn,208,9
+87,direct,Business,Business,Business,end_turn,142,4
+88,direct,World,World,World,end_turn,166,3
+89,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,120,9
+90,direct,Business,Business,Business,end_turn,122,4
+91,direct,Sports,Sports,Sports,end_turn,151,5
+92,direct,Sports,Sports,Sports,end_turn,165,5
+93,direct,Business,Business,Business,end_turn,161,4
+94,direct,Business,Business,Business,end_turn,156,4
+95,direct,World,World,World,end_turn,150,3
+96,direct,World,World,World,end_turn,127,3
+97,direct,Business,Business,Business,end_turn,150,4
+98,direct,Business,Business,Business,end_turn,168,4
+99,direct,Sports,Sports,Sports,end_turn,143,5
+100,direct,Business,Business,Business,end_turn,160,4
+101,direct,Business,Business,Business,end_turn,152,4
+102,direct,Sports,Sports,Sports,end_turn,157,5
+103,direct,Sports,Sports,Sports,end_turn,181,5
+104,direct,Sports,Sports,Sports,end_turn,128,5
+105,direct,Sports,Sports,Sports,end_turn,153,5
+106,direct,Business,Business,Business,end_turn,160,4
+107,direct,Sci/Tech,Business,Business,end_turn,153,4
+108,direct,Sports,Sports,Sports,end_turn,122,5
+109,direct,Sports,Sports,Sports,end_turn,121,5
+110,direct,World,World,World,end_turn,127,3
+111,direct,Business,Business,Business,end_turn,151,4
+112,direct,World,World,World,end_turn,124,3
+113,direct,World,World,World,end_turn,161,3
+114,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,111,9
+115,direct,Sports,Sports,Sports,end_turn,154,5
+116,direct,Sci/Tech,Business,Business,end_turn,144,4
+117,direct,Business,Business,Business,end_turn,155,4
+118,direct,World,World,World,end_turn,106,3
+119,direct,Business,Business,Business,end_turn,157,4
+120,direct,Business,Sci/Tech,Sci/Tech,end_turn,137,9
+121,direct,Sports,Sports,Sports,end_turn,178,5
+122,direct,World,World,World,end_turn,159,3
+123,direct,World,World,World,end_turn,125,3
+124,direct,Business,Business,Business,end_turn,117,4
+125,direct,Business,Business,Business,end_turn,133,4
+126,direct,World,World,World,end_turn,140,3
+127,direct,Sports,Sports,Sports,end_turn,143,5
+128,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,123,9
+129,direct,Business,Business,Business,end_turn,146,4
+130,direct,World,World,World,end_turn,175,3
+131,direct,Business,Business,Business,end_turn,146,4
+132,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,156,9
+133,direct,World,World,World,end_turn,158,3
+134,direct,Business,Business,Business,end_turn,124,4
+135,direct,Sports,Sports,Sports,end_turn,141,5
+136,direct,Business,Business,Business,end_turn,145,4
+137,direct,Sports,Sports,Sports,end_turn,124,5
+138,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,127,9
+139,direct,Sports,Sports,Sports,end_turn,129,5
+140,direct,World,World,World,end_turn,125,3
+141,direct,World,Sports,Sports,end_turn,105,5
+142,direct,World,World,World,end_turn,141,3
+143,direct,Business,Business,Business,end_turn,132,4
+144,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,138,9
+145,direct,Business,Business,Business,end_turn,147,4
+146,direct,Business,World,World,end_turn,123,3
+147,direct,Sports,Sports,Sports,end_turn,153,5
+148,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,148,9
+149,direct,Sci/Tech,Business,Business,end_turn,133,4
+150,direct,World,World,World,end_turn,152,3
+151,direct,World,World,World,end_turn,112,3
+152,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,151,9
+153,direct,Business,Business,Business,end_turn,139,4
+154,direct,Business,Business,Business,end_turn,123,4
+155,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,166,9
+156,direct,World,World,World,end_turn,147,3
+157,direct,Sports,Sports,Sports,end_turn,152,5
+158,direct,Business,Business,Business,end_turn,157,4
+159,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,331,9
+160,direct,World,World,World,end_turn,154,3
+161,direct,Sports,Sports,Sports,end_turn,136,5
+162,direct,World,World,World,end_turn,132,3
+163,direct,World,World,World,end_turn,162,3
+164,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,124,9
+165,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,106,9
+166,direct,Sports,Sports,Sports,end_turn,164,5
+167,direct,Sci/Tech,Business,Business,end_turn,125,4
+168,direct,World,Sci/Tech,Sci/Tech,end_turn,130,9
+169,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,133,9
+170,direct,Business,Business,Business,end_turn,164,4
+171,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,130,9
+172,direct,Business,Business,Business,end_turn,158,4
+173,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,158,9
+174,direct,World,World,World,end_turn,146,3
+175,direct,World,World,World,end_turn,168,3
+176,direct,Sports,Sports,Sports,end_turn,128,5
+177,direct,Business,Business,Business,end_turn,142,4
+178,direct,World,World,World,end_turn,171,3
+179,direct,World,World,World,end_turn,160,3
+180,direct,Business,Business,Business,end_turn,149,4
+181,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,93,9
+182,direct,Sports,Sports,Sports,end_turn,143,5
+183,direct,Sports,Sports,Sports,end_turn,119,5
+184,direct,World,World,World,end_turn,135,3
+185,direct,Sports,Sports,Sports,end_turn,216,5
+186,direct,Sci/Tech,Business,Business,end_turn,140,4
+187,direct,Sports,Sports,Sports,end_turn,141,5
+188,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,175,9
+189,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,156,9
+190,direct,Sports,Sports,Sports,end_turn,146,5
+191,direct,World,World,World,end_turn,155,3
+192,direct,Business,Business,Business,end_turn,141,4
+193,direct,World,World,World,end_turn,228,3
+194,direct,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,101,9
+195,direct,Sports,Sports,Sports,end_turn,151,5
+196,direct,Business,Business,Business,end_turn,153,4
+197,direct,Sci/Tech,Business,Business,end_turn,149,4
+198,direct,World,World,World,end_turn,179,3
+199,direct,Sports,Sports,Sports,end_turn,139,5
+0,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1208,9
+1,few_shot,Business,Business,Business,end_turn,1184,4
+2,few_shot,Business,Business,Business,end_turn,1208,4
+3,few_shot,World,World,World,end_turn,1223,3
+4,few_shot,Sports,Sports,Sports,end_turn,1231,5
+5,few_shot,Sports,Sports,Sports,end_turn,1198,5
+6,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1187,9
+7,few_shot,World,World,World,end_turn,1179,3
+8,few_shot,World,World,World,end_turn,1173,3
+9,few_shot,Business,Business,Business,end_turn,1212,4
+10,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1181,9
+11,few_shot,World,World,World,end_turn,1241,3
+12,few_shot,World,World,World,end_turn,1171,3
+13,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1195,9
+14,few_shot,World,World,World,end_turn,1179,3
+15,few_shot,World,Business,Business,end_turn,1164,4
+16,few_shot,Sci/Tech,World,World,end_turn,1185,3
+17,few_shot,World,World,World,end_turn,1214,3
+18,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1149,9
+19,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1231,9
+20,few_shot,Sports,Sports,Sports,end_turn,1214,5
+21,few_shot,Business,Business,Business,end_turn,1217,4
+22,few_shot,Sports,Sports,Sports,end_turn,1205,5
+23,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1212,9
+24,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1214,9
+25,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1176,9
+26,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1182,9
+27,few_shot,Sci/Tech,World,World,end_turn,1186,3
+28,few_shot,Sports,Sports,Sports,end_turn,1193,5
+29,few_shot,Sports,Sports,Sports,end_turn,1179,5
+30,few_shot,Business,Business,Business,end_turn,1186,4
+31,few_shot,Business,Business,Business,end_turn,1386,4
+32,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1192,9
+33,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1165,9
+34,few_shot,World,World,World,end_turn,1210,3
+35,few_shot,Sports,Sports,Sports,end_turn,1201,5
+36,few_shot,Sports,Sports,Sports,end_turn,1206,5
+37,few_shot,Sports,Sports,Sports,end_turn,1204,5
+38,few_shot,World,World,World,end_turn,1206,3
+39,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1190,9
+40,few_shot,Sci/Tech,Business,Business,end_turn,1196,4
+41,few_shot,World,World,World,end_turn,1218,3
+42,few_shot,Business,Business,Business,end_turn,1271,4
+43,few_shot,Business,Business,Business,end_turn,1178,4
+44,few_shot,Sports,Sports,Sports,end_turn,1243,5
+45,few_shot,World,World,World,end_turn,1193,3
+46,few_shot,Business,Business,Business,end_turn,1176,4
+47,few_shot,Business,Business,Business,end_turn,1194,4
+48,few_shot,Sports,Sports,Sports,end_turn,1237,5
+49,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1155,9
+50,few_shot,Sports,Sports,Sports,end_turn,1213,5
+51,few_shot,World,World,World,end_turn,1200,3
+52,few_shot,Business,Business,Business,end_turn,1192,4
+53,few_shot,Sports,Sports,Sports,end_turn,1183,5
+54,few_shot,Sports,Sports,Sports,end_turn,1224,5
+55,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1181,9
+56,few_shot,Sports,Sports,Sports,end_turn,1175,5
+57,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1191,9
+58,few_shot,World,World,World,end_turn,1160,3
+59,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1202,9
+60,few_shot,World,World,World,end_turn,1205,3
+61,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1180,9
+62,few_shot,Business,Business,Business,end_turn,1178,4
+63,few_shot,Business,Sci/Tech,Sci/Tech,end_turn,1287,9
+64,few_shot,Business,Business,Business,end_turn,1190,4
+65,few_shot,Sports,Sports,Sports,end_turn,1197,5
+66,few_shot,Business,Business,Business,end_turn,1178,4
+67,few_shot,World,World,World,end_turn,1185,3
+68,few_shot,Sci/Tech,World,World,end_turn,1202,3
+69,few_shot,Sports,Sports,Sports,end_turn,1205,5
+70,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1212,9
+71,few_shot,Sports,Sports,Sports,end_turn,1174,5
+72,few_shot,World,World,World,end_turn,1209,3
+73,few_shot,Business,Business,Business,end_turn,1178,4
+74,few_shot,Sports,Business,Business,end_turn,1192,4
+75,few_shot,Sports,Sports,Sports,end_turn,1199,5
+76,few_shot,Business,World,World,end_turn,1178,3
+77,few_shot,Sports,Sports,Sports,end_turn,1200,5
+78,few_shot,Sports,Sports,Sports,end_turn,1174,5
+79,few_shot,Sports,Sports,Sports,end_turn,1267,5
+80,few_shot,Business,Business,Business,end_turn,1184,4
+81,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1193,9
+82,few_shot,Business,Business,Business,end_turn,1180,4
+83,few_shot,World,World,World,end_turn,1203,3
+84,few_shot,World,Sci/Tech,Sci/Tech,end_turn,1237,9
+85,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1176,9
+86,few_shot,World,Sci/Tech,Sci/Tech,end_turn,1255,9
+87,few_shot,Business,Business,Business,end_turn,1189,4
+88,few_shot,World,World,World,end_turn,1213,3
+89,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1167,9
+90,few_shot,Business,Business,Business,end_turn,1169,4
+91,few_shot,Sports,Sports,Sports,end_turn,1198,5
+92,few_shot,Sports,Sports,Sports,end_turn,1212,5
+93,few_shot,Business,Business,Business,end_turn,1208,4
+94,few_shot,Business,Business,Business,end_turn,1203,4
+95,few_shot,World,World,World,end_turn,1197,3
+96,few_shot,World,World,World,end_turn,1174,3
+97,few_shot,Business,Business,Business,end_turn,1197,4
+98,few_shot,Business,Business,Business,end_turn,1215,4
+99,few_shot,Sports,Sports,Sports,end_turn,1190,5
+100,few_shot,Business,Business,Business,end_turn,1207,4
+101,few_shot,Business,Sci/Tech,Sci/Tech,end_turn,1199,9
+102,few_shot,Sports,Sports,Sports,end_turn,1204,5
+103,few_shot,Sports,Sports,Sports,end_turn,1228,5
+104,few_shot,Sports,Business,Business,end_turn,1175,4
+105,few_shot,Sports,Sports,Sports,end_turn,1200,5
+106,few_shot,Business,Business,Business,end_turn,1207,4
+107,few_shot,Sci/Tech,Business,Business,end_turn,1200,4
+108,few_shot,Sports,Sports,Sports,end_turn,1169,5
+109,few_shot,Sports,Sports,Sports,end_turn,1168,5
+110,few_shot,World,World,World,end_turn,1174,3
+111,few_shot,Business,Business,Business,end_turn,1198,4
+112,few_shot,World,World,World,end_turn,1171,3
+113,few_shot,World,World,World,end_turn,1208,3
+114,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1158,9
+115,few_shot,Sports,Sports,Sports,end_turn,1201,5
+116,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1191,9
+117,few_shot,Business,Business,Business,end_turn,1202,4
+118,few_shot,World,World,World,end_turn,1153,3
+119,few_shot,Business,Business,Business,end_turn,1204,4
+120,few_shot,Business,Sci/Tech,Sci/Tech,end_turn,1184,9
+121,few_shot,Sports,Sports,Sports,end_turn,1225,5
+122,few_shot,World,World,World,end_turn,1206,3
+123,few_shot,World,World,World,end_turn,1172,3
+124,few_shot,Business,Sci/Tech,Sci/Tech,end_turn,1164,9
+125,few_shot,Business,Business,Business,end_turn,1180,4
+126,few_shot,World,World,World,end_turn,1187,3
+127,few_shot,Sports,Sports,Sports,end_turn,1190,5
+128,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1170,9
+129,few_shot,Business,Business,Business,end_turn,1193,4
+130,few_shot,World,World,World,end_turn,1222,3
+131,few_shot,Business,Business,Business,end_turn,1193,4
+132,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1203,9
+133,few_shot,World,World,World,end_turn,1205,3
+134,few_shot,Business,Business,Business,end_turn,1171,4
+135,few_shot,Sports,Sports,Sports,end_turn,1188,5
+136,few_shot,Business,Business,Business,end_turn,1192,4
+137,few_shot,Sports,Sports,Sports,end_turn,1171,5
+138,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1174,9
+139,few_shot,Sports,Sports,Sports,end_turn,1176,5
+140,few_shot,World,World,World,end_turn,1172,3
+141,few_shot,World,Sports,Sports,end_turn,1152,5
+142,few_shot,World,World,World,end_turn,1188,3
+143,few_shot,Business,Business,Business,end_turn,1179,4
+144,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1185,9
+145,few_shot,Business,Business,Business,end_turn,1194,4
+146,few_shot,Business,World,World,end_turn,1170,3
+147,few_shot,Sports,Sports,Sports,end_turn,1200,5
+148,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1195,9
+149,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1180,9
+150,few_shot,World,World,World,end_turn,1199,3
+151,few_shot,World,World,World,end_turn,1159,3
+152,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1198,9
+153,few_shot,Business,Business,Business,end_turn,1186,4
+154,few_shot,Business,Business,Business,end_turn,1170,4
+155,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1213,9
+156,few_shot,World,World,World,end_turn,1194,3
+157,few_shot,Sports,Sports,Sports,end_turn,1199,5
+158,few_shot,Business,Business,Business,end_turn,1204,4
+159,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1378,9
+160,few_shot,World,World,World,end_turn,1201,3
+161,few_shot,Sports,Sports,Sports,end_turn,1183,5
+162,few_shot,World,World,World,end_turn,1179,3
+163,few_shot,World,World,World,end_turn,1209,3
+164,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1171,9
+165,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1153,9
+166,few_shot,Sports,Sports,Sports,end_turn,1211,5
+167,few_shot,Sci/Tech,Business,Business,end_turn,1172,4
+168,few_shot,World,Sci/Tech,Sci/Tech,end_turn,1177,9
+169,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1180,9
+170,few_shot,Business,Business,Business,end_turn,1211,4
+171,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1177,9
+172,few_shot,Business,Business,Business,end_turn,1205,4
+173,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1205,9
+174,few_shot,World,World,World,end_turn,1193,3
+175,few_shot,World,World,World,end_turn,1215,3
+176,few_shot,Sports,Sports,Sports,end_turn,1175,5
+177,few_shot,Business,Business,Business,end_turn,1189,4
+178,few_shot,World,World,World,end_turn,1218,3
+179,few_shot,World,World,World,end_turn,1207,3
+180,few_shot,Business,Business,Business,end_turn,1196,4
+181,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1140,9
+182,few_shot,Sports,Sports,Sports,end_turn,1190,5
+183,few_shot,Sports,Sports,Sports,end_turn,1166,5
+184,few_shot,World,World,World,end_turn,1182,3
+185,few_shot,Sports,Sports,Sports,end_turn,1263,5
+186,few_shot,Sci/Tech,Business,Business,end_turn,1187,4
+187,few_shot,Sports,Sports,Sports,end_turn,1188,5
+188,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1222,9
+189,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1203,9
+190,few_shot,Sports,Sports,Sports,end_turn,1193,5
+191,few_shot,World,World,World,end_turn,1202,3
+192,few_shot,Business,Business,Business,end_turn,1188,4
+193,few_shot,World,World,World,end_turn,1275,3
+194,few_shot,Sci/Tech,Sci/Tech,Sci/Tech,end_turn,1148,9
+195,few_shot,Sports,Sports,Sports,end_turn,1198,5
+196,few_shot,Business,Business,Business,end_turn,1200,4
+197,few_shot,Sci/Tech,Business,Business,end_turn,1196,4
+198,few_shot,World,World,World,end_turn,1226,3
+199,few_shot,Sports,Sports,Sports,end_turn,1186,5
+0,reasoning,Sci/Tech,Sci/Tech,"The article covers a security vulnerability in Cisco routers and networking software, which is a technology topic.
+
+Label: Sci/Tech",end_turn,186,44
+1,reasoning,Business,Business,"The article focuses on airline industry financial losses and the effect of rising oil prices on carriers' costs, which is a business and economics topic.
+
+Label: Business",end_turn,162,51
+2,reasoning,Business,Business,"The article reports on a telecom company's quarterly financial loss and asset write-downs, which is corporate financial news.
+
+Label: Business",end_turn,186,44
+3,reasoning,World,World,"The article covers a U.S. Secretary of State's diplomatic visits to Japan, China, and South Korea to discuss North Korea's nuclear program and other international matters, which is a foreign affairs story.
+
+Label: World",end_turn,201,73
+4,reasoning,Sports,Sports,"The article reports a baseball game result, with players, a Red Sox win, and a ninth-inning double, so it belongs under Sports.
+
+Label: Sports",end_turn,209,51
+5,reasoning,Sports,Sports,"The article is about a baseball player's contract and his chances to break a home run record, which is squarely a sports story.
+
+Label: Sports",end_turn,176,42
+6,reasoning,Sci/Tech,Sci/Tech,"The article discusses NASA's space shuttle, its orbiter, and engineering recommendations for in-flight inspection and repair of insulation tiles and carbon-carbon panels, which is a science and technology topic.
+
+Label: Sci/Tech",end_turn,165,81
+7,reasoning,World,World,"The article reports a violent attack on a military headquarters in Iraq, which is a current international event rather than sports, business, or technology.
+
+Label: World",end_turn,157,47
+8,reasoning,World,World,"The article covers a press freedom ranking of countries by a media watchdog, which is a matter of international political and social affairs rather than business, sports, or technology.
+
+Label: World",end_turn,151,55
+9,reasoning,Business,Business,"The article centers on a corporate takeover bid, a rival buyer, and the financial value involved, which are core business news topics.
+
+Label: Business",end_turn,190,46
+10,reasoning,Sci/Tech,Sci/Tech,"The article reports a product safety recall of Apple's PowerBook G4 batteries, which is a story about a technology company's hardware.
+
+Label: Sci/Tech",end_turn,159,54
+11,reasoning,World,World,"The article reports militants beheading hostages and threatening further killings, which is a conflict and geopolitical news story about Iraq and national leaders.
+
+Label: World",end_turn,219,52
+12,reasoning,World,World,"The article focuses on a political campaign rivalry between Democratic and Republican figures (Cheney, Kerry, Edwards), which falls under world/national politics news.
+
+Label: World",end_turn,149,60
+13,reasoning,Sci/Tech,Sci/Tech,"The article covers the pricing and launch of Sony's PlayStation Portable, a consumer gaming device competing with Nintendo, which places it squarely in technology and consumer electronics.
+
+Label: Sci/Tech",end_turn,173,72
+14,reasoning,World,World,"The article discusses peace prospects and regional cooperation in the Great Lakes region of Africa, which is a matter of international politics and diplomacy.
+
+Label: World",end_turn,157,54
+15,reasoning,World,Business,"The article reports on producer price index movements and inflation concerns, which are economic and financial matters.
+
+Label: Business",end_turn,142,37
+16,reasoning,Sci/Tech,World,"The article reports on food security and water scarcity across a region of countries, a geopolitical and humanitarian issue covered in a wire story about a study.
+
+Label: World",end_turn,163,52
+17,reasoning,World,World,"The article covers a legal matter involving a former head of state's war crimes trial at The Hague, which falls under international news rather than sports, business, or technology.
+
+Label: World",end_turn,192,54
+18,reasoning,Sci/Tech,Sci/Tech,"This article is about a company that outsources e-mail hosting, which is a technology service offered to businesses.
+
+Label: Sci/Tech",end_turn,127,44
+19,reasoning,Sci/Tech,Sci/Tech,"The article covers a new consumer handheld device with a display technology and operating system, which is a product and technology announcement.
+
+Label: Sci/Tech",end_turn,209,47
+20,reasoning,Sports,Sports,"The article covers a baseball player's performance and an upcoming game between the Astros and Cardinals, which is sports coverage.
+
+Label: Sports",end_turn,192,48
+21,reasoning,Business,Business,"The article reports on a major airline possibly filing for bankruptcy protection, which is a corporate financial matter.
+
+Label: Business",end_turn,195,43
+22,reasoning,Sports,Sports,"The article covers a driver's qualifying performance and championship standings in a motorsport race, which falls under sports coverage.
+
+Label: Sports",end_turn,183,46
+23,reasoning,Sci/Tech,Sci/Tech,"The article reports an archaeological discovery about when humans first appeared in North America, which is a scientific finding rather than a political, sporting, or financial story.
+
+Label: Sci/Tech",end_turn,190,60
+24,reasoning,Sci/Tech,Sci/Tech,"The article reports on a survey-based report card grading Americans' hand hygiene habits, which is a health-focused topic rather than politics, sports, or business news.
+
+Label: Sci/Tech",end_turn,192,62
+25,reasoning,Sci/Tech,Sci/Tech,"The article discusses problems with online digital music stores and proposes improvements, which is a technology-focused topic about consumer digital products and services.
+
+Label: Sci/Tech",end_turn,154,55
+26,reasoning,Sci/Tech,Sci/Tech,"The article covers a spacecraft mission to study gamma ray bursts from deep space, which is a scientific and technological topic about astronomy and space instruments.
+
+Label: Sci/Tech",end_turn,160,62
+27,reasoning,Sci/Tech,Sci/Tech,"The article centers on the resignation of NASA's administrator, a leader of a major space agency, which falls under science and technology coverage.
+
+Label: Sci/Tech",end_turn,164,53
+28,reasoning,Sports,Sports,"The article reports on a basketball game between the Toronto Raptors and the Seattle SuperSonics, covering the final score and game result.
+
+Label: Sports",end_turn,171,51
+29,reasoning,Sports,Sports,"The article covers tennis players advancing in a tournament, which is a sporting event.
+
+Label: Sports",end_turn,157,34
+30,reasoning,Business,Business,"The article covers a labor contract with pay cuts, reduced benefits, and cost-cutting measures at an airline, which are corporate financial and employment matters.
+
+Label: Business",end_turn,164,58
+31,reasoning,Business,Business,"The article centers on stock market movements and corporate earnings forecasts from Ford and Qualcomm, which are core business and financial news topics.
+
+Label: Business",end_turn,364,52
+32,reasoning,Sci/Tech,Sci/Tech,"The article covers a European spacecraft using an advanced thruster and its trajectory toward the Moon, which is a space-exploration and engineering story.
+
+Label: Sci/Tech",end_turn,170,59
+33,reasoning,Sci/Tech,Sci/Tech,"The article covers a corporate acquisition and market trends in mobile ad hoc networking equipment, which is a technology industry topic with a business angle.
+
+Label: Sci/Tech",end_turn,143,59
+34,reasoning,World,World,"The article focuses on government security measures and a political threat against a Dutch lawmaker, which is a matter of international political news.
+
+Label: World",end_turn,188,44
+35,reasoning,Sports,Sports,"The article covers a golfer's tournament winnings and records, which is a sports story.
+
+Label: Sports",end_turn,179,34
+36,reasoning,Sports,Sports,"The article reports on a tennis match result between Elena Bovina and Venus Williams at a tournament, which is a sporting event.
+
+Label: Sports",end_turn,184,49
+37,reasoning,Sports,Sports,"The article centers on the United States Anti-Doping Agency's efforts to punish athletes in a doping scandal, which is a sports story.
+
+Label: Sports",end_turn,182,52
+38,reasoning,World,World,"The article reports on a head of state signing an international climate agreement, which is a political and diplomatic matter.
+
+Label: World",end_turn,184,39
+39,reasoning,Sci/Tech,Sci/Tech,"The article covers IBM acquiring Venetica, a company providing content-integration software, which is a technology business deal.
+
+Label: Sci/Tech",end_turn,168,48
+40,reasoning,Sci/Tech,Business,"The article covers a venture capital funding round for a network security technology company and its investment from a security software firm, which is a business and financing story centered on a tech company.
+
+Label: Business",end_turn,174,54
+41,reasoning,World,World,"The article covers police tear gas, arrests, and a general strike responding to a deadly attack at a political rally in Bangladesh, which is international political news.
+
+Label: World",end_turn,196,54
+42,reasoning,Business,Business,"The article reports on a major oilfield services company weighing a spin-off or sale of one of its units based on stock performance, which is corporate finance and market news.
+
+Label: Business",end_turn,249,55
+43,reasoning,Business,Business,"The article covers a major oil company's bankruptcy filing and the threatened auction of its production unit, which are financial and corporate matters.
+
+Label: Business",end_turn,156,50
+44,reasoning,Sports,Sports,"The article covers a baseball game between the Cardinals and Red Sox, focusing on pitcher and batter matchup details, which is squarely sports coverage.
+
+Label: Sports",end_turn,221,59
+45,reasoning,World,World,"The article reports a suicide bombing and kidnappings in Iraq, which are geopolitical and conflict events covered under world news.
+
+Label: World",end_turn,171,48
+46,reasoning,Business,Business,"The article discusses bank checks, account funds, bounced checks, and overdraft fees, which are all personal and commercial banking topics.
+
+Label: Business",end_turn,154,50
+47,reasoning,Business,Business,"The article centers on a media company's quarterly revenue results and investor reaction, which is a financial and corporate performance story.
+
+Label: Business",end_turn,172,45
+48,reasoning,Sports,Sports,"The article reports on a high school girls' soccer game and league title, which is a sports event.
+
+Label: Sports",end_turn,215,35
+49,reasoning,Sci/Tech,Sci/Tech,"The article is about Matrix Semiconductor's memory chips and their layered transistor design, which is a technical hardware topic.
+Label: Sci/Tech",end_turn,133,52
+50,reasoning,Sports,Sports,"The article reports on a college football game result, with a player's return from injury and team performance, which falls under sports coverage.
+
+Label: Sports",end_turn,191,43
+51,reasoning,World,World,"The article covers diplomatic relations between China, India, and Pakistan, which falls under international affairs.
+
+Label: World",end_turn,178,39
+52,reasoning,Business,Business,"The article covers a regulatory decision by the SEC on hedge funds, which are investment vehicles, so it falls under financial news.
+
+Label: Business",end_turn,170,49
+53,reasoning,Sports,Sports,"The article covers a football club's match result and a former player's narrative, which is sports coverage. Label: Sports",end_turn,161,35
+54,reasoning,Sports,Sports,"The article is about tennis matches at the US Open, covering player results and performance, which falls under sports coverage.
+
+Label: Sports",end_turn,202,42
+55,reasoning,Sci/Tech,Sci/Tech,"The article covers IBM releasing reports on computer network security threats, which is a technology topic.
+
+Label: Sci/Tech",end_turn,159,41
+56,reasoning,Sports,Sports,"The article discusses the Baseball Hall of Fame's Veterans Committee ballot, which is a sports topic about player selection.
+
+Label: Sports",end_turn,153,50
+57,reasoning,Sci/Tech,Sci/Tech,"The article covers a new personal digital assistant device from PalmOne and its technical features like flash memory and data protection, which is a consumer technology product story.
+
+Label: Sci/Tech",end_turn,169,59
+58,reasoning,World,World,"The article concerns a political leader's security and Israel's Gaza disengagement plan, which is a matter of international politics and conflict.
+
+Label: World",end_turn,138,48
+59,reasoning,Sci/Tech,Sci/Tech,"The article covers Nokia's anti-counterfeiting technology for its phone batteries, which is a product and technology story from the consumer electronics industry.
+
+Label: Sci/Tech",end_turn,180,60
+60,reasoning,World,World,"The article covers royal family personal matters and newly surfaced tapes of Princess Diana, which is a news story about public figures and international affairs rather than sports, business, or technology.
+
+Label: World",end_turn,183,62
+61,reasoning,Sci/Tech,Sci/Tech,"The article is about Harvard researchers seeking permission to use cloning technology to create human stem cells, which is a scientific research and biotechnology topic.
+
+Label: Sci/Tech",end_turn,158,60
+62,reasoning,Business,Business,"The article reports on jobless claims and import price changes, which are economic indicators covered by business and financial news.
+
+Label: Business",end_turn,156,40
+63,reasoning,Business,Business,"The article covers a company's music download pricing and business strategy, which falls under the business and commercial domain.
+
+Label: Business",end_turn,265,39
+64,reasoning,Business,Business,"The article focuses on stock market movements and investor reactions, which is business and finance news, even though it references a political event as the cause.
+
+Label: Business",end_turn,168,46
+65,reasoning,Sports,Sports,"The article is about a tennis player's health and a match result at a tournament, so it belongs in the Sports category.
+
+Label: Sports",end_turn,175,42
+66,reasoning,Business,Business,"The article covers a settlement between General Electric and the Securities and Exchange Commission over shareholder disclosure, which is a corporate and financial regulatory matter.
+
+Label: Business",end_turn,156,60
+67,reasoning,World,World,"The article covers Middle East political developments and the Palestinian-Israeli conflict following Yasser Arafat's death, which is a geopolitical matter.
+
+Label: World",end_turn,163,56
+68,reasoning,Sci/Tech,Sci/Tech,"The article reports law enforcement arrests and criminal complaints related to online fraud, which is a crime and justice story centered on the government's response to internet-based scams.
+
+Label: Sci/Tech",end_turn,180,63
+69,reasoning,Sports,Sports,"The article is about tennis, specifically Jimmy Connors' comments to British tennis players, which places it squarely in the sports domain.
+
+Label: Sports",end_turn,183,51
+70,reasoning,Sci/Tech,Sci/Tech,"The article reports a security vulnerability in the Linux kernel, a technical software matter, so it belongs with science and technology news.
+
+Label: Sci/Tech",end_turn,190,52
+71,reasoning,Sports,Sports,"The article focuses on David Beckham, a famous soccer player, taking on an acting role in a film, which is entertainment news most closely tied to sports personalities.
+
+Label: Sports",end_turn,152,59
+72,reasoning,World,World,"The article discusses a political figure's remarks about North Korea and a diplomatic visit, which is a matter of international relations.
+
+Label: World",end_turn,187,45
+73,reasoning,Business,Business,"The article is about accounting rulemaking and the expensing of stock options, which is a corporate finance and accounting matter, so it belongs under Business.
+
+Label: Business",end_turn,156,54
+74,reasoning,Sports,Business,"The article is about a newspaper changing its print format from broadsheet to tabloid, which is a media-industry business decision rather than world events, sports, or science and technology.
+
+Label: Business",end_turn,170,59
+75,reasoning,Sports,Sports,"The article covers team selection decisions (dropping players like Parthiv Patel and Yuvraj Singh) after a cricket Test match against Australia, which is a sports story.
+
+Label: Sports",end_turn,177,64
+76,reasoning,Business,Business,"The article covers a government imposing a large financial penalty on an oil company for environmental damage, which is primarily a story about corporate finance and regulation rather than international politics or science.
+
+Label: Business",end_turn,156,62
+77,reasoning,Sports,Sports,"The article covers a US Open tennis semi-final involving Lleyton Hewitt, which is a sporting event.
+
+Label: Sports",end_turn,178,45
+78,reasoning,Sports,Sports,"The article is about a university athletic director interviewing candidates to replace a college football coach, which is sports news.
+
+Label: Sports",end_turn,152,41
+79,reasoning,Sports,Sports,"The article is a review of a biography about Joe Namath, a famous football player, and discusses his career and personal life, so it belongs in the Sports category.
+
+Label: Sports",end_turn,245,55
+80,reasoning,Business,Business,"The article is about companies (Comcast, Sony, MGM) agreeing to a corporate acquisition deal, which is a business transaction.
+Label: Business",end_turn,162,52
+81,reasoning,Sci/Tech,Sci/Tech,"The article covers Microsoft's plans to sell its low-cost Windows XP Starter Edition in Russia, a software product sold in emerging markets, which is a technology product topic handled as a business expansion.
+
+Label: Sci/Tech",end_turn,171,78
+82,reasoning,Business,Business,"The article focuses on technology stocks and their movement in Asian markets, which is a market and investing story rather than a science or product story.
+
+Label: Business",end_turn,158,47
+83,reasoning,World,World,"The article reports on the killing of Nepalese hostages in Iraq and the public reaction to it, which is a news event about violence and international affairs.
+
+Label: World",end_turn,181,52
+84,reasoning,World,Sci/Tech,"The article reports on research findings about biological differences between men and women and how they affect diseases and treatment, which is a health and science topic.
+
+Label: Sci/Tech",end_turn,215,52
+85,reasoning,Sci/Tech,Sci/Tech,"The article covers legislation about spyware, a technology-related crime, and its penalties, which fits best within technology news rather than the other categories.
+
+Label: Sci/Tech",end_turn,154,55
+86,reasoning,World,World,"The article covers a state regulatory decision on vehicle emissions rules and their industry impact, which is primarily a policy and environmental story rather than a sports, business, or technology story.
+
+Label: World",end_turn,233,63
+87,reasoning,Business,Business,"The article covers the merger of two telecommunications companies, Cingular Wireless and AT&T Wireless, which is a corporate acquisition affecting the telecom industry's market structure.
+
+Label: Business",end_turn,167,67
+88,reasoning,World,World,"The article reports on a hurricane's strength, path, and expected impact on islands and countries, which is a current events story about international weather and disasters.
+
+Label: World",end_turn,191,50
+89,reasoning,Sci/Tech,Sci/Tech,"The article discusses a video game's new features and graphics, which falls under technology and gaming coverage.
+
+Label: Sci/Tech",end_turn,145,43
+90,reasoning,Business,Business,"The article centers on US tariffs and international trade disputes over shrimp imports, which is a matter of commerce and trade policy.
+
+Label: Business",end_turn,147,48
+91,reasoning,Sports,Sports,"The article covers a football manager's comments ahead of a match between Manchester United and Arsenal, so it is about sports.
+
+Label: Sports",end_turn,176,46
+92,reasoning,Sports,Sports,"The article reports on a tennis match result between two players at an ATP tournament, which is a sporting event.
+
+Label: Sports",end_turn,190,40
+93,reasoning,Business,Business,"The article reports on the financial deficit of a federal agency that backs failed pension funds, which is a financial and economic matter.
+
+Label: Business",end_turn,186,46
+94,reasoning,Business,Business,"The article centers on a corporate dispute involving a stock buyout offer and a multi-billion-dollar acquisition between pharmaceutical companies, which is a business matter.
+
+Label: Business",end_turn,181,63
+95,reasoning,World,World,"The article reports on a poll of voter preferences in a presidential race between John Kerry and George W. Bush, which is political news most closely aligned with the World category.
+
+Label: World",end_turn,175,56
+96,reasoning,World,World,"The article focuses on diplomatic positions regarding Turkey's potential EU membership talks, which is a political and international affairs matter.
+
+Label: World",end_turn,152,49
+97,reasoning,Business,Business,"The article focuses on stock index performance and an investment bank strategist's market assessment, which are financial market topics.
+
+Label: Business",end_turn,175,42
+98,reasoning,Business,Business,"The article focuses on currency exchange rates and traders' expectations about the dollar's value against the euro and yen, which is a financial market story.
+
+Label: Business",end_turn,193,51
+99,reasoning,Sports,Sports,"The article is a game preview covering a Boston Red Sox pitcher and an upcoming baseball game against the Tampa Bay Devil Rays, which is clearly sports coverage.
+
+Label: Sports",end_turn,168,68
+100,reasoning,Business,Business,"The article is about a major bank relocating jobs and cutting labor costs, which is a corporate and financial story.
+
+Label: Business",end_turn,185,42
+101,reasoning,Business,Business,"The article focuses on a biotechnology company's stock price movement and an FDA regulatory clearance, which are business and market news rooted in a corporate and pharmaceutical development context.
+
+Label: Business",end_turn,177,65
+102,reasoning,Sports,Sports,"The article reports on a basketball game result and playoff qualification for the Connecticut Sun, a WNBA team, so it belongs in Sports.
+
+Label: Sports",end_turn,182,55
+103,reasoning,Sports,Sports,"The article covers a baseball game, a pitcher's performance, and a team's pursuit of a World Series title, all of which fall under sports.
+
+Label: Sports",end_turn,206,52
+104,reasoning,Sports,Sports,"The article concerns a financial bid for a football club and its stadium, which is a sports business matter but centers on the sports club's ownership and assets.
+
+Label: Sports",end_turn,153,53
+105,reasoning,Sports,Sports,"The article reports on a college football coaching change, which falls under the sports topic.
+
+Label: Sports",end_turn,178,32
+106,reasoning,Business,Business,"The article reports on movements in oil prices and the stance of OPEC and Saudi Arabia on supply, which is an economic and market story.
+
+Label: Business",end_turn,185,51
+107,reasoning,Sci/Tech,Business,"The article reports a networking equipment company's auditor resigning and the company restating its financial results, which is a corporate financial matter.
+
+Label: Business",end_turn,178,47
+108,reasoning,Sports,Sports,"The article discusses a football club's recent league results and its chances in the Champions League, which are sports matters.
+
+Label: Sports",end_turn,147,40
+109,reasoning,Sports,Sports,"The article focuses on sports collectibles and an NFL player (Kyle Orton), so it belongs to the Sports category even though it touches on dealers and profit.
+
+Label: Sports",end_turn,146,60
+110,reasoning,World,World,"The article covers a diplomatic action at the UN Security Council regarding an international military conflict, which falls under world affairs.
+
+Label: World",end_turn,152,45
+111,reasoning,Business,Business,"The article reports on Ford's monthly vehicle sales declining, which is a corporate sales and financial performance story.
+
+Label: Business",end_turn,176,44
+112,reasoning,World,World,"The article reports a deadly bombing and its casualties in a city abroad, which is a geopolitical and international affairs event.
+
+Label: World",end_turn,149,45
+113,reasoning,World,World,"The article describes a British minister's visit to a camp in Sudan, focusing on humanitarian conditions and aid, which is a world affairs story.
+
+Label: World",end_turn,186,53
+114,reasoning,Sci/Tech,Sci/Tech,"The article covers WiMAX, a wireless broadband technology, and whether it could replace DSL internet service, which is a question about telecommunications and computing infrastructure.
+
+Label: Sci/Tech",end_turn,136,66
+115,reasoning,Sports,Sports,"The article centers on baseball's steroid testing policy and the commissioner's position on it, which is a sports matter.
+
+Label: Sports",end_turn,179,44
+116,reasoning,Sci/Tech,Business,"The article covers a corporate legal settlement between two technology-related parties, which falls under the business and legal side of the tech industry. Label: Business",end_turn,169,46
+117,reasoning,Business,Business,"The article centers on a multimillion-pound takeover deal involving airport operators and a toll motorway company, which is a corporate acquisition story.
+
+Label: Business",end_turn,180,53
+118,reasoning,World,World,"This article concerns a controversy over a photo of Australian soldiers, which is a matter of international affairs and military conduct, so it best fits the World category.
+
+Label: World",end_turn,131,54
+119,reasoning,Business,Business,"The article reports on crude oil price movements and market selling triggered by supply concerns, which is a financial market story.
+
+Label: Business",end_turn,182,42
+120,reasoning,Business,Sci/Tech,"The article focuses on a consumer survey about spyware awareness and a new initiative by a technology company and a nonprofit, which falls under technology and computer security topics.
+
+Label: Sci/Tech",end_turn,162,64
+121,reasoning,Sports,Sports,"The article covers a San Francisco Giants baseball game and quotes slugger Barry Bonds about a big win, so it is clearly about sports.
+
+Label: Sports",end_turn,203,55
+122,reasoning,World,World,"The article covers a U.S. president's diplomatic message to a foreign leader about Russia's political reforms, which is a matter of international relations.
+
+Label: World",end_turn,184,51
+123,reasoning,World,World,"The article focuses on political corruption and a survey about political parties in India, which is a matter of international politics and governance.
+
+Label: World",end_turn,150,41
+124,reasoning,Business,Business,"The article covers America Online launching an online shopping service to boost revenue, which is a company strategy and e-commerce business move.
+
+Label: Business",end_turn,142,46
+125,reasoning,Business,Business,"The article centers on a corporate executive facing fraud charges over inflated financial results, which is a business and financial matter.
+
+Label: Business",end_turn,158,44
+126,reasoning,World,World,"The article reports armed clashes between US troops and insurgents in Iraq that caused casualties, which is a matter of international conflict and current events.
+
+Label: World",end_turn,165,51
+127,reasoning,Sports,Sports,"The article discusses a football club manager's views on players' strike partnership in the Premiership, which is a sports topic.
+
+Label: Sports",end_turn,168,44
+128,reasoning,Sci/Tech,Sci/Tech,"The article is about a software company's product development plans for its next Windows operating system, which falls under technology news.
+
+Label: Sci/Tech",end_turn,148,43
+129,reasoning,Business,Business,"The article centers on stock market movements, currency values, and a company's earnings report, which are all financial market topics.
+
+Label: Business",end_turn,171,41
+130,reasoning,World,World,"The article reports a court sentencing in Indonesia for a militant's role in a bombing, which is a international news event rather than sports, business, or technology.
+
+Label: World",end_turn,200,53
+131,reasoning,Business,Business,"The article covers negotiations between a major automaker and its labour union over cost reductions, which is a corporate and economic matter.
+
+Label: Business",end_turn,171,46
+132,reasoning,Sci/Tech,Sci/Tech,"The article focuses on the inventor of the World Wide Web discussing technical standards for how computers communicate, which is a technology topic.
+
+Label: Sci/Tech",end_turn,181,54
+133,reasoning,World,World,"The article focuses on how the United States restructured its intelligence apparatus and compares it with the practices of its Western allies, which is a matter of international government affairs.
+
+Label: World",end_turn,183,56
+134,reasoning,Business,Business,"The article centers on oil prices moving in response to a US presidential election outcome, which is primarily an economic market story.
+
+Label: Business",end_turn,149,43
+135,reasoning,Sports,Sports,"The article reports on a baseball player's injury and absence from a game, which is sports coverage.
+
+Label: Sports",end_turn,166,37
+136,reasoning,Business,Business,"The article covers U.S. Treasury yields and bond market trading, which is a financial markets topic.
+
+Label: Business",end_turn,170,39
+137,reasoning,Sports,Sports,"The article discusses a basketball team's record, games, and a matchup against the Toronto Raptors, which are all sports content.
+
+Label: Sports",end_turn,149,47
+138,reasoning,Sci/Tech,Sci/Tech,"The article focuses on Google's project to digitally archive millions of books and its broader goal of indexing printed material, music, and video, which is a technology and internet company initiative.
+
+Label: Sci/Tech",end_turn,152,65
+139,reasoning,Sports,Sports,"The article covers a WNBA playoff game between the Connecticut Sun and the Washington Mystics, which is a sports event.
+
+Label: Sports",end_turn,154,49
+140,reasoning,World,World,"The article focuses on the U.S. government seeking a large emergency funding increase for military operations in Iraq and Afghanistan, which is a fiscal and policy matter with an international context.
+
+Label: World",end_turn,150,65
+141,reasoning,World,Sports,"The article is about Olympic events and British athletes competing for gold, which falls under sports coverage.
+Label: Sports",end_turn,130,39
+142,reasoning,World,World,"The article covers the death and funeral of a political leader with international dignitaries attending, which is a world affairs story.
+
+Label: World",end_turn,166,41
+143,reasoning,Business,Business,"The article reports weekly changes in US commercial crude oil inventories, a topic tied to energy markets and economic indicators, so it falls under Business.
+
+Label: Business",end_turn,157,55
+144,reasoning,Sci/Tech,Sci/Tech,"The article covers the launch of a new line of enterprise handheld devices for business professionals, which is a technology product announcement aimed at commercial users.
+
+Label: Sci/Tech",end_turn,163,58
+145,reasoning,Business,Business,"The article centers on stock index movements and Intel's sales forecast lifting the Japanese tech sector, which is a market and corporate finance story.
+
+Label: Business",end_turn,172,53
+146,reasoning,Business,World,"The article reports an international security incident involving a attack at the headquarters of Britain's MI5 intelligence service, which is a current-events story about a foreign country's government and public safety.
+
+Label: World",end_turn,148,62
+147,reasoning,Sports,Sports,"The article reports the death of a professional soccer player during a match, which is a sports event.
+
+Label: Sports",end_turn,178,34
+148,reasoning,Sci/Tech,Sci/Tech,"The article reports on spacecraft imagery of Saturn's moons taken by NASA's Cassini probe, which is a space science and technology topic.
+
+Label: Sci/Tech",end_turn,173,59
+149,reasoning,Sci/Tech,Business,"The article covers Salesforce.com launching an on-demand support product and focuses on CRM and ERP software, which are enterprise business technology tools sold to companies.
+
+Label: Business",end_turn,158,59
+150,reasoning,World,World,"The article reports on a British Prime Minister's health and personal recovery from a medical procedure, which is political and international news rather than sports, business, or technology.
+
+Label: World",end_turn,177,54
+151,reasoning,World,World,"The article covers the funeral and public mourning of a political leader amid Middle East tensions, which is a geopolitical event rather than sports, business, or technology.
+
+Label: World",end_turn,137,56
+152,reasoning,Sci/Tech,Sci/Tech,"The article describes the specifications and features of a consumer handheld device (Dell Axim X50v), which is a product review-style piece about technology hardware.
+
+Label: Sci/Tech",end_turn,176,59
+153,reasoning,Business,Business,"The article reports on a cable company's quarterly financial results, including its loss and revenue growth, which is a business and finance topic.
+
+Label: Business",end_turn,164,47
+154,reasoning,Business,Business,"The article reports on factory orders and new home sales, which are economic indicators covering manufacturing and the housing market.
+
+Label: Business",end_turn,148,43
+155,reasoning,Sci/Tech,Business,"The article covers a company launching a new pricing and licensing model for its enterprise software products, which is a business and commercial matter rooted in technology products.
+
+Label: Business",end_turn,191,53
+156,reasoning,World,World,"The article centers on a crime investigation into a drug kingpin and a journalist's murder, which falls under world affairs rather than sports, business, or technology.
+
+Label: World",end_turn,172,55
+157,reasoning,Sports,Sports,"The article is about a cricket player's performance and its effect on a national team's selection and tournament prospects, which is clearly sports coverage.
+
+Label: Sports",end_turn,177,51
+158,reasoning,Business,Business,"The article covers United Airlines' bankruptcy restructuring, including replacing employee pensions and cutting pay and benefits, which are corporate finance and labor matters.
+
+Label: Business",end_turn,182,62
+159,reasoning,Sci/Tech,Sci/Tech,"The article discusses a handheld computer (the OQO), its operating system choice, and the PDA/handtop market, which falls squarely under technology.
+
+Label: Sci/Tech",end_turn,356,58
+160,reasoning,World,World,"The article reports on a kidnapped aid worker and a protest demanding her release in Baghdad, which is a story about international conflict and humanitarian crisis.
+
+Label: World",end_turn,179,57
+161,reasoning,Sports,Sports,"The article reports on a football match result and league standings in the English Premiership, which is a sporting event.
+
+Label: Sports",end_turn,161,38
+162,reasoning,World,World,"The article covers a political appointment and its fallout involving a government nominee for a homeland security post, which falls under national and international politics.
+
+Label: World",end_turn,157,46
+163,reasoning,World,World,"The article covers a prime minister surviving no-confidence votes in parliament, which is a political and governmental event in Israel and so falls under World news.
+
+Label: World",end_turn,187,52
+164,reasoning,Sci/Tech,Sci/Tech,"The article focuses on TiVo, a company known for digital video recording technology, and its new product for transferring TV content to portable devices, which is a technology and consumer electronics story.
+
+Label: Sci/Tech",end_turn,149,67
+165,reasoning,Sci/Tech,Sci/Tech,"The article covers Verizon, a telecommunications company, expanding its DSL internet service to new areas, which is a business and technology product rollout.
+
+Label: Sci/Tech",end_turn,131,57
+166,reasoning,Sports,Sports,"The article reports on a golf competition (the Ryder Cup) and describes match results and player performances, which places it squarely in the sports domain.
+
+Label: Sports",end_turn,189,52
+167,reasoning,Sci/Tech,Business,"The article centers on a corporate leadership change at a software company, which falls under business news about executive appointments in the technology industry.
+
+Label: Business",end_turn,150,45
+168,reasoning,World,Sci/Tech,"The article discusses a safety technology for vehicles and a study by the insurance industry about its potential to save lives, which fits the technology and automotive safety coverage typically grouped under Sci/Tech.
+
+Label: Sci/Tech",end_turn,155,76
+169,reasoning,Sci/Tech,Sci/Tech,"The article discusses customer loyalty rankings for major IT vendors like Cisco, IBM, Microsoft, and SAP, which is a matter of how technology companies perform in the market.
+
+Label: Sci/Tech",end_turn,158,72
+170,reasoning,Business,Business,"The article covers an airline cutting flight routes as part of a cost-reduction plan, which is a corporate and industry business decision.
+
+Label: Business",end_turn,189,48
+171,reasoning,Sci/Tech,Sci/Tech,"The article covers a new video game trailer and its official site, which falls under technology and entertainment coverage in the Sci/Tech category.
+
+Label: Sci/Tech",end_turn,155,54
+172,reasoning,Business,Business,"The article is about the CEO of Walt Disney Co. planning to step down, which is a corporate leadership and company management story.
+
+Label: Business",end_turn,183,46
+173,reasoning,Sci/Tech,Sci/Tech,"The article covers a technology company's anti-spam efforts and related online attacks, which falls under the internet and computing domain.
+
+Label: Sci/Tech",end_turn,183,50
+174,reasoning,World,World,"The article covers a court proceeding involving a former head of state and an international war crimes tribunal, which falls under world news.
+
+Label: World",end_turn,171,43
+175,reasoning,World,World,"The article covers an armed clash between Palestinian gunmen and Israeli troops in Gaza, which is a geopolitical and conflict story.
+
+Label: World",end_turn,193,53
+176,reasoning,Sports,Sports,"The article is about a former player's form, national team selection, and retirement plans in international football, which is a sports story.
+
+Label: Sports",end_turn,153,41
+177,reasoning,Business,Business,"The article reports on stock market movements and investor reactions to an insurance industry investigation, which is financial market news.
+
+Label: Business",end_turn,167,42
+178,reasoning,World,World,"The article covers a British prime minister's party conference and the hostage crisis in Iraq, which are political and international affairs.
+
+Label: World",end_turn,196,44
+179,reasoning,World,World,"The article reports the death of Yasser Arafat, a political leader, and concerns Palestinian statehood and international attention, which falls under world affairs.
+
+Label: World",end_turn,185,54
+180,reasoning,Business,Business,"The article centers on an airline's pension funding decision and its financial and regulatory consequences, which is a corporate finance matter.
+
+Label: Business",end_turn,174,47
+181,reasoning,Sci/Tech,Sci/Tech,"The article covers Dell releasing new hardware products aimed at businesses and home offices, which is a technology product announcement.
+
+Label: Sci/Tech",end_turn,118,50
+182,reasoning,Sports,Sports,"The article is about a tennis player announcing the end of her season due to fatigue, which is a sports story.
+
+Label: Sports",end_turn,168,40
+183,reasoning,Sports,Sports,"The article focuses on golfers Woods and Mickelson and a team event, which is sports coverage despite the social-event details.
+
+Label: Sports",end_turn,144,47
+184,reasoning,World,World,"The article covers an Israeli military strike in Damascus targeting Hamas, which is a geopolitical and international conflict story.
+
+Label: World",end_turn,160,47
+185,reasoning,Sports,Sports,"The article reports on a tennis tournament match result, involving Wimbledon champion Maria Sharapova advancing in the Swisscom Challenge, which is a sporting event.
+
+Label: Sports",end_turn,241,65
+186,reasoning,Sci/Tech,Business,"The article covers RealNetworks, a technology company, and its strategic shift toward selling paid Internet content, which is a business and industry story about a tech firm's market strategy.
+
+Label: Business",end_turn,165,62
+187,reasoning,Sports,Sports,"The article reports an MLB player, J.D. Drew of the Atlanta Braves, missing a game against the St. Louis Cardinals due to injury, which is baseball coverage.
+
+Label: Sports",end_turn,166,67
+188,reasoning,Sci/Tech,Sci/Tech,"The article reports newly discovered security vulnerabilities in enterprise software products from Cisco, Veritas, and Samba, which falls squarely within technology news.
+
+Label: Sci/Tech",end_turn,200,64
+189,reasoning,Sci/Tech,Sci/Tech,"The article covers Yahoo and Google competing to launch search features for cell phones, which is a story about technology products and tech company rivalry.
+
+Label: Sci/Tech",end_turn,181,55
+190,reasoning,Sports,Sports,"The article discusses baseball home run and run totals in relation to drug testing, which is a sports topic.
+
+Label: Sports",end_turn,171,40
+191,reasoning,World,World,"The article covers a US military prosecution tied to the Abu Ghraib prison abuse scandal in Iraq, which is a geopolitical and government/military news story.
+
+Label: World",end_turn,180,59
+192,reasoning,Business,Business,"The article covers a labor dispute involving a grocery workers union, contract proposals from grocery chains, and a union vote, all of which are economic and employment matters.
+
+Label: Business",end_turn,166,58
+193,reasoning,World,World,"The article covers a political and military conflict involving Iraq's top Shiite cleric and fighting in Najaf, which falls under world affairs rather than business, sports, or technology.
+
+Label: World",end_turn,253,63
+194,reasoning,Sci/Tech,Sci/Tech,"The article focuses on cybercrime and the threats it poses, which relates to technology and digital security rather than politics, sports, or markets.
+
+Label: Sci/Tech",end_turn,126,55
+195,reasoning,Sports,Sports,"The article reports a fan disrupting professional golfer Mike Weir during a tournament, which is a sporting event.
+
+Label: Sports",end_turn,176,45
+196,reasoning,Business,Business,"The article discusses shareholder votes on corporate governance matters such as director elections, auditor appointments, and executive pay, which are financial and corporate affairs.
+
+Label: Business",end_turn,178,58
+197,reasoning,Sci/Tech,Business,"The article covers a regulatory review of a deal between Microsoft and Time Warner, which is a corporate merger and antitrust matter.
+
+Label: Business",end_turn,174,51
+198,reasoning,World,World,"The article reports on French troops clashing with protesters in Ivory Coast and a diplomatic peace mission, which are international political and security events.
+
+Label: World",end_turn,204,50
+199,reasoning,Sports,Sports,"The article reports a basketball team roster move (activating a player from injured list), which is sports news.
+
+Label: Sports",end_turn,164,37
